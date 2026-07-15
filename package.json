@@ -1,0 +1,12 @@
+{
+  "name": "hoopsbot-fleet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Autonomous HoopsMatic 73-9 jackpot hunter — Node + Puppeteer fleet",
+  "scripts": {
+    "start": "node run.js"
+  },
+  "dependencies": {
+    "puppeteer": "^23.11.1"
+  }
+}
